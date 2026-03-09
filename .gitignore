@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+
+# Data
+data/
+dataset/
+tiny-imagenet-200/
+*.zip
+*.tar
+*.tar.gz
+
+# Kaggle
+.kaggle/
+
+# Images (except result images)
+*.jpg
+*.jpeg
+*.png
+# Allow these specific result files
+!loss_plot.png
+!reconstruction_samples.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Cache
+.cache/
+*.pkl
+
+# OS
+Thumbs.db
+.DS_Store
